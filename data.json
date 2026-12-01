@@ -2224,5 +2224,35 @@
     "name": "無罪",
     "points": 10,
     "categories": ["定番"]
+  },
+  {
+    "id": "374", 
+    "name": "へんてこダンス",
+    "points": 300,
+    "categories": ["ネタ"]
+},
+{
+    "id": "375", 
+    "name": "そしてこの顔である",
+    "points": 300,
+    "categories": ["定番"]
+  },
+{
+    "id": "376", 
+    "name": "ふつうのサイコロ",
+    "points": 100,
+    "categories": ["おもちゃ"]
+},
+    {
+    "id": "377", 
+    "name": "滅",
+    "points": 10,
+    "categories": ["ネタ"]
+  },
+{
+    "id": "378", 
+    "name": "フッ軽",
+    "points": 10,
+    "categories": ["ネタ"]
   }
 ]
